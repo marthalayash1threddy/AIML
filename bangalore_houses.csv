@@ -1,0 +1,701 @@
+locality,sqft,bhk,floor,parking,furnishing,metro_km,rate_per_sqft,base_price,parking_cost,furnishing_cost,total_price
+HSR Layout,1301,3,10,1,Fully Furnished,2.1,10500,158.34,1.0,10.0,171.79
+Jayanagar,1279,2,4,1,Fully Furnished,0.8,11000,154.19,1.0,10.0,165.2
+Yelahanka,1456,3,0,2,Semi-Furnished,1.8,6000,90.93,1.9,5.0,96.18
+Banashankari,1395,3,0,1,Unfurnished,0.5,8500,123.35,1.0,0.0,126.72
+Jayanagar,1030,2,11,2,Semi-Furnished,0.8,11000,134.58,1.9,5.0,136.07
+Banashankari,1477,3,8,2,Unfurnished,0.5,8500,148.17,1.9,0.0,151.81
+BTM Layout,2934,4,0,2,Unfurnished,1.5,9000,268.1,1.9,0.0,266.95
+BTM Layout,2261,4,2,2,Fully Furnished,1.5,9000,218.92,1.9,10.0,238.8
+Jayanagar,882,2,6,2,Fully Furnished,0.8,11000,110.48,1.9,10.0,120.91
+Whitefield,963,2,1,1,Unfurnished,1.0,8500,89.1,1.0,0.0,92.95
+Electronic City,1105,2,2,2,Unfurnished,3.5,6200,73.3,1.9,0.0,78.9
+Electronic City,997,2,1,1,Fully Furnished,3.5,6200,66.43,1.0,10.0,76.93
+Whitefield,1101,2,1,1,Fully Furnished,1.0,8500,101.41,1.0,10.0,117.45
+Banashankari,521,1,3,1,Unfurnished,0.5,8500,49.27,1.0,0.0,49.68
+HSR Layout,1620,3,2,2,Semi-Furnished,2.1,10500,181.41,1.9,5.0,195.24
+Banashankari,2404,4,2,1,Fully Furnished,0.5,8500,221.91,1.0,10.0,232.4
+Koramangala,1214,2,5,1,Fully Furnished,1.2,14000,190.33,1.0,10.0,211.01
+Marathahalli,1139,2,9,1,Unfurnished,0.6,8000,107.14,1.0,0.0,105.53
+HSR Layout,1438,3,2,1,Fully Furnished,2.1,10500,161.55,1.0,10.0,163.97
+Jayanagar,1049,2,2,1,Semi-Furnished,0.8,11000,124.55,1.0,5.0,130.95
+Koramangala,504,1,5,0,Fully Furnished,1.2,14000,79.29,0.0,10.0,91.04
+HSR Layout,633,1,2,0,Semi-Furnished,2.1,10500,70.62,0.0,5.0,76.12
+Koramangala,1540,3,5,1,Semi-Furnished,1.2,14000,242.2,1.0,5.0,254.03
+Banashankari,517,1,3,0,Unfurnished,0.5,8500,48.9,0.0,0.0,48.72
+Electronic City,1208,3,1,1,Fully Furnished,3.5,6200,81.38,1.0,10.0,94.35
+Electronic City,1568,3,6,1,Semi-Furnished,3.5,6200,109.47,1.0,5.0,110.79
+Electronic City,2402,4,2,1,Semi-Furnished,3.5,6200,158.8,1.0,5.0,168.1
+Marathahalli,889,2,2,2,Semi-Furnished,0.6,8000,78.12,1.9,5.0,82.78
+Marathahalli,652,1,2,0,Fully Furnished,0.6,8000,56.56,0.0,10.0,65.43
+Jayanagar,854,2,1,1,Fully Furnished,0.8,11000,101.98,1.0,10.0,108.29
+Indiranagar,1965,3,2,0,Semi-Furnished,0.3,15000,316.31,0.0,5.0,334.79
+BTM Layout,3115,4,0,2,Semi-Furnished,1.5,9000,284.27,1.9,5.0,280.35
+Yelahanka,1139,2,0,0,Unfurnished,1.8,6000,70.62,0.0,0.0,68.87
+Electronic City,1268,2,1,2,Unfurnished,3.5,6200,83.66,1.9,0.0,81.97
+HSR Layout,1676,3,7,2,Unfurnished,2.1,10500,196.89,1.9,0.0,197.63
+Koramangala,3076,4,2,2,Semi-Furnished,1.2,14000,457.6,1.9,5.0,455.22
+Yelahanka,1058,2,1,0,Semi-Furnished,1.8,6000,69.27,0.0,5.0,76.89
+Yelahanka,1461,3,0,1,Fully Furnished,1.8,6000,91.23,1.0,10.0,97.53
+Whitefield,669,1,1,1,Unfurnished,1.0,8500,61.28,1.0,0.0,63.21
+Koramangala,1881,4,7,1,Unfurnished,1.2,14000,296.38,1.0,0.0,285.57
+Koramangala,1716,3,2,2,Semi-Furnished,1.2,14000,256.49,1.9,5.0,254.41
+HSR Layout,825,2,4,2,Unfurnished,2.1,10500,94.98,1.9,0.0,97.95
+HSR Layout,3086,4,3,2,Semi-Furnished,2.1,10500,349.76,1.9,5.0,354.84
+Electronic City,1107,2,10,1,Fully Furnished,3.5,6200,79.3,1.0,10.0,88.22
+Indiranagar,1349,2,2,1,Unfurnished,0.3,15000,217.05,1.0,0.0,212.59
+Marathahalli,900,2,2,1,Unfurnished,0.6,8000,79.05,1.0,0.0,82.2
+Jayanagar,1221,2,4,1,Fully Furnished,0.8,11000,147.34,1.0,10.0,163.31
+Whitefield,2871,4,3,2,Unfurnished,1.0,8500,267.79,1.9,0.0,266.23
+Jayanagar,882,2,3,2,Semi-Furnished,0.8,11000,107.33,1.9,5.0,115.41
+Yelahanka,1645,3,4,2,Semi-Furnished,1.8,6000,109.69,1.9,5.0,112.55
+Yelahanka,2113,3,0,1,Unfurnished,1.8,6000,129.95,1.0,0.0,132.02
+Electronic City,2088,3,2,0,Semi-Furnished,3.5,6200,137.3,0.0,5.0,136.12
+Koramangala,1972,3,0,1,Fully Furnished,1.2,14000,279.35,1.0,10.0,293.87
+Indiranagar,1743,3,8,1,Semi-Furnished,0.3,15000,303.6,1.0,5.0,297.58
+Electronic City,956,2,1,1,Unfurnished,3.5,6200,63.83,1.0,0.0,64.32
+Marathahalli,972,2,5,1,Unfurnished,0.6,8000,89.38,1.0,0.0,90.8
+Banashankari,1807,4,5,2,Semi-Furnished,0.5,8500,176.79,1.9,5.0,187.71
+Electronic City,1785,3,6,1,Semi-Furnished,3.5,6200,123.95,1.0,5.0,132.37
+Yelahanka,921,2,4,1,Unfurnished,1.8,6000,61.92,1.0,0.0,60.49
+Koramangala,1286,2,4,1,Semi-Furnished,1.2,14000,195.66,1.0,5.0,209.45
+HSR Layout,946,2,3,1,Unfurnished,2.1,10500,108.45,1.0,0.0,110.91
+Electronic City,531,1,1,1,Semi-Furnished,3.5,6200,35.28,1.0,5.0,41.56
+Whitefield,1255,2,0,1,Fully Furnished,1.0,8500,109.4,1.0,10.0,126.28
+HSR Layout,1210,2,3,1,Unfurnished,2.1,10500,137.82,1.0,0.0,136.59
+Electronic City,812,2,5,1,Semi-Furnished,3.5,6200,57.41,1.0,5.0,62.9
+Jayanagar,547,1,0,1,Semi-Furnished,0.8,11000,61.63,1.0,5.0,69.38
+Yelahanka,1017,2,7,1,Semi-Furnished,1.8,6000,70.04,1.0,5.0,79.83
+Banashankari,2062,3,2,1,Fully Furnished,0.5,8500,189.66,1.0,10.0,201.31
+Yelahanka,1957,3,3,1,Semi-Furnished,1.8,6000,129.58,1.0,5.0,134.07
+Whitefield,2615,4,3,2,Semi-Furnished,1.0,8500,244.48,1.9,5.0,249.25
+Electronic City,705,1,2,0,Semi-Furnished,3.5,6200,46.34,0.0,5.0,52.13
+Whitefield,1814,3,5,1,Fully Furnished,1.0,8500,174.96,1.0,10.0,177.16
+HSR Layout,886,2,3,0,Unfurnished,2.1,10500,101.77,0.0,0.0,101.14
+Indiranagar,874,2,0,1,Semi-Furnished,0.3,15000,134.66,1.0,5.0,135.03
+Koramangala,1373,3,4,1,Semi-Furnished,1.2,14000,210.29,1.0,5.0,218.87
+Whitefield,1076,2,1,1,Unfurnished,1.0,8500,99.18,1.0,0.0,104.14
+Indiranagar,2476,4,0,1,Semi-Furnished,0.3,15000,378.97,1.0,5.0,373.97
+Marathahalli,809,2,5,0,Fully Furnished,0.6,8000,74.95,0.0,10.0,86.18
+Whitefield,1263,2,1,0,Unfurnished,1.0,8500,115.87,0.0,0.0,119.11
+Banashankari,1345,2,2,1,Semi-Furnished,0.5,8500,123.78,1.0,5.0,132.65
+Marathahalli,1167,2,2,1,Fully Furnished,0.6,8000,101.56,1.0,10.0,112.18
+Banashankari,1940,3,0,1,Unfurnished,0.5,8500,169.78,1.0,0.0,165.96
+Yelahanka,1758,3,2,1,Unfurnished,1.8,6000,114.6,1.0,0.0,120.07
+BTM Layout,1220,2,2,1,Fully Furnished,1.5,9000,117.88,1.0,10.0,130.31
+Yelahanka,1381,3,3,1,Unfurnished,1.8,6000,92.85,1.0,0.0,96.51
+Electronic City,804,2,4,1,Semi-Furnished,3.5,6200,55.25,1.0,5.0,60.3
+Banashankari,1506,3,3,0,Unfurnished,0.5,8500,142.59,0.0,0.0,137.02
+Yelahanka,2402,4,2,2,Unfurnished,1.8,6000,156.43,1.9,0.0,165.65
+Marathahalli,1914,3,2,0,Semi-Furnished,0.6,8000,166.13,0.0,5.0,166.3
+Whitefield,1259,3,6,1,Unfurnished,1.0,8500,122.95,1.0,0.0,124.99
+Yelahanka,1231,3,3,1,Unfurnished,1.8,6000,83.28,1.0,0.0,83.36
+HSR Layout,2191,3,2,1,Unfurnished,2.1,10500,243.7,1.0,0.0,244.88
+Jayanagar,1064,2,2,2,Semi-Furnished,0.8,11000,126.28,1.9,5.0,130.2
+Banashankari,602,1,3,0,Fully Furnished,0.5,8500,56.68,0.0,10.0,65.24
+HSR Layout,1685,3,0,2,Unfurnished,2.1,10500,179.08,1.9,0.0,173.68
+Indiranagar,1314,3,2,1,Unfurnished,0.3,15000,213.09,1.0,0.0,218.84
+BTM Layout,3106,4,1,1,Unfurnished,1.5,9000,298.39,1.0,0.0,313.91
+Marathahalli,1502,3,1,1,Unfurnished,0.6,8000,131.39,1.0,0.0,136.8
+Koramangala,1608,3,2,2,Fully Furnished,1.2,14000,240.64,1.9,10.0,246.96
+Electronic City,1941,3,3,2,Semi-Furnished,3.5,6200,130.52,1.9,5.0,135.2
+HSR Layout,1541,3,0,2,Fully Furnished,2.1,10500,164.15,1.9,10.0,172.71
+HSR Layout,1334,3,0,2,Unfurnished,2.1,10500,142.7,1.9,0.0,142.05
+Banashankari,2118,3,2,1,Unfurnished,0.5,8500,194.68,1.0,0.0,193.74
+Banashankari,743,1,1,1,Fully Furnished,0.5,8500,68.21,1.0,10.0,75.54
+Yelahanka,1234,2,6,1,Fully Furnished,1.8,6000,84.29,1.0,10.0,98.9
+Marathahalli,1323,2,1,0,Semi-Furnished,0.6,8000,114.72,0.0,5.0,123.59
+Electronic City,1246,3,0,1,Semi-Furnished,3.5,6200,79.61,1.0,5.0,84.14
+Whitefield,1511,3,6,2,Unfurnished,1.0,8500,146.56,1.9,0.0,153.45
+Indiranagar,1215,3,9,2,Fully Furnished,0.3,15000,213.19,1.9,10.0,217.58
+BTM Layout,1102,2,6,0,Semi-Furnished,1.5,9000,112.12,0.0,5.0,121.04
+Indiranagar,1319,2,4,0,Semi-Furnished,0.3,15000,216.54,0.0,5.0,222.41
+Marathahalli,939,2,2,1,Semi-Furnished,0.6,8000,82.34,1.0,5.0,88.15
+BTM Layout,957,2,1,1,Fully Furnished,1.5,9000,93.14,1.0,10.0,102.45
+HSR Layout,1068,2,3,1,Fully Furnished,2.1,10500,122.02,1.0,10.0,127.81
+Whitefield,853,2,1,1,Fully Furnished,1.0,8500,79.28,1.0,10.0,94.38
+Yelahanka,1890,3,5,2,Unfurnished,1.8,6000,128.99,1.9,0.0,135.44
+Electronic City,903,2,5,2,Fully Furnished,3.5,6200,63.48,1.9,10.0,78.23
+Banashankari,1909,3,1,1,Fully Furnished,0.5,8500,175.94,1.0,10.0,182.81
+Electronic City,920,2,2,1,Semi-Furnished,3.5,6200,61.54,1.0,5.0,68.28
+Marathahalli,971,2,0,0,Semi-Furnished,0.6,8000,80.78,0.0,5.0,84.0
+Electronic City,711,1,0,1,Fully Furnished,3.5,6200,44.39,1.0,10.0,56.19
+Jayanagar,1192,2,1,1,Unfurnished,0.8,11000,141.09,1.0,0.0,145.57
+HSR Layout,1654,3,1,1,Unfurnished,2.1,10500,185.12,1.0,0.0,182.85
+Indiranagar,969,2,1,2,Semi-Furnished,0.3,15000,156.81,1.9,5.0,158.99
+HSR Layout,838,2,2,1,Unfurnished,2.1,10500,94.54,1.0,0.0,99.24
+Yelahanka,1408,3,5,0,Fully Furnished,1.8,6000,97.35,0.0,10.0,103.08
+Marathahalli,1049,2,11,1,Semi-Furnished,0.6,8000,100.78,1.0,5.0,110.49
+Yelahanka,3022,4,0,2,Semi-Furnished,1.8,6000,185.43,1.9,5.0,195.44
+Marathahalli,1869,3,5,1,Fully Furnished,0.6,8000,170.45,1.0,10.0,180.54
+Marathahalli,1780,3,3,0,Unfurnished,0.6,8000,157.93,0.0,0.0,164.65
+Banashankari,1974,3,9,1,Semi-Furnished,0.5,8500,196.31,1.0,5.0,210.56
+Banashankari,1876,3,3,1,Unfurnished,0.5,8500,176.44,1.0,0.0,178.45
+Yelahanka,1686,3,11,2,Fully Furnished,1.8,6000,121.11,1.9,10.0,126.48
+Yelahanka,1293,2,5,1,Semi-Furnished,1.8,6000,88.16,1.0,5.0,96.43
+Whitefield,2096,3,2,1,Semi-Furnished,1.0,8500,191.79,1.0,5.0,202.69
+Banashankari,2061,3,2,2,Unfurnished,0.5,8500,189.57,1.9,0.0,192.86
+Yelahanka,2144,3,2,1,Unfurnished,1.8,6000,138.73,1.0,0.0,138.13
+Yelahanka,1018,2,4,1,Unfurnished,1.8,6000,68.11,1.0,0.0,72.22
+Banashankari,846,2,0,1,Fully Furnished,0.5,8500,75.08,1.0,10.0,86.25
+Marathahalli,1207,2,9,1,Semi-Furnished,0.6,8000,113.33,1.0,5.0,119.22
+Whitefield,893,2,5,2,Semi-Furnished,1.0,8500,86.99,1.9,5.0,89.66
+Jayanagar,837,2,1,2,Unfurnished,0.8,11000,100.01,1.9,0.0,97.84
+Whitefield,1191,2,4,0,Unfurnished,1.0,8500,111.64,0.0,0.0,108.15
+Koramangala,665,1,6,0,Fully Furnished,1.2,14000,104.1,0.0,10.0,115.65
+Whitefield,977,2,1,1,Fully Furnished,1.0,8500,90.35,1.0,10.0,103.35
+Indiranagar,1562,3,2,1,Semi-Furnished,0.3,15000,252.41,1.0,5.0,262.89
+HSR Layout,1850,3,6,2,Unfurnished,2.1,10500,216.83,1.9,0.0,216.72
+Koramangala,1555,3,3,2,Unfurnished,1.2,14000,237.52,1.9,0.0,242.95
+Electronic City,1772,3,5,1,Semi-Furnished,3.5,6200,123.08,1.0,5.0,126.96
+Marathahalli,670,1,2,0,Semi-Furnished,0.6,8000,58.08,0.0,5.0,60.09
+HSR Layout,721,1,1,0,Unfurnished,2.1,10500,80.22,0.0,0.0,79.18
+Banashankari,2655,4,7,1,Fully Furnished,0.5,8500,256.64,1.0,10.0,280.95
+BTM Layout,1866,3,1,1,Semi-Furnished,1.5,9000,180.2,1.0,5.0,177.45
+Indiranagar,3193,4,5,2,Semi-Furnished,0.3,15000,538.22,1.9,5.0,532.41
+Marathahalli,2936,4,1,1,Unfurnished,0.6,8000,253.89,1.0,0.0,263.61
+BTM Layout,684,1,0,0,Semi-Furnished,1.5,9000,62.6,0.0,5.0,70.21
+BTM Layout,1520,3,1,1,Fully Furnished,1.5,9000,147.66,1.0,10.0,158.13
+Indiranagar,1265,2,2,1,Semi-Furnished,0.3,15000,203.74,1.0,5.0,215.68
+HSR Layout,2117,3,0,2,Semi-Furnished,2.1,10500,223.85,1.9,5.0,223.56
+Koramangala,1199,2,6,2,Semi-Furnished,1.2,14000,188.01,1.9,5.0,199.73
+Indiranagar,569,1,7,0,Semi-Furnished,0.3,15000,96.39,0.0,5.0,104.78
+Jayanagar,977,2,3,0,Semi-Furnished,0.8,11000,118.54,0.0,5.0,125.88
+Whitefield,1226,2,8,1,Fully Furnished,1.0,8500,121.58,1.0,10.0,133.53
+Jayanagar,1252,2,8,0,Semi-Furnished,0.8,11000,159.88,0.0,5.0,167.1
+BTM Layout,2000,3,2,1,Unfurnished,1.5,9000,192.8,1.0,0.0,196.61
+Banashankari,2151,3,1,2,Fully Furnished,0.5,8500,197.64,1.9,10.0,209.03
+BTM Layout,1709,3,0,2,Semi-Furnished,1.5,9000,157.16,1.9,5.0,171.72
+Koramangala,2105,3,7,2,Semi-Furnished,1.2,14000,329.24,1.9,5.0,350.45
+Yelahanka,970,2,1,0,Fully Furnished,1.8,6000,63.77,0.0,10.0,74.5
+Indiranagar,1084,2,6,0,Fully Furnished,0.3,15000,183.79,0.0,10.0,197.63
+Electronic City,2501,4,11,2,Semi-Furnished,3.5,6200,181.6,1.9,5.0,182.18
+Indiranagar,1114,2,1,1,Semi-Furnished,0.3,15000,179.8,1.0,5.0,177.97
+Electronic City,1332,2,1,1,Unfurnished,3.5,6200,87.72,1.0,0.0,91.65
+BTM Layout,1311,2,3,0,Semi-Furnished,1.5,9000,128.96,0.0,5.0,130.5
+Jayanagar,1702,3,1,0,Unfurnished,0.8,11000,201.69,0.0,0.0,201.26
+Marathahalli,2034,3,2,2,Unfurnished,0.6,8000,176.25,1.9,0.0,186.33
+Banashankari,1423,3,5,2,Semi-Furnished,0.5,8500,138.97,1.9,5.0,150.06
+Marathahalli,897,2,7,2,Unfurnished,0.6,8000,82.74,1.9,0.0,88.04
+Indiranagar,1947,3,4,2,Semi-Furnished,0.3,15000,319.72,1.9,5.0,332.23
+Koramangala,1741,3,0,2,Unfurnished,1.2,14000,247.15,1.9,0.0,253.12
+BTM Layout,2362,4,4,2,Unfurnished,1.5,9000,232.98,1.9,0.0,238.9
+BTM Layout,2101,4,6,1,Fully Furnished,1.5,9000,214.06,1.0,10.0,232.19
+Indiranagar,2024,3,2,1,Unfurnished,0.3,15000,325.66,1.0,0.0,341.13
+Yelahanka,1735,3,1,1,Unfurnished,1.8,6000,113.16,1.0,0.0,109.1
+Marathahalli,804,2,5,1,Semi-Furnished,0.6,8000,74.5,1.0,5.0,82.99
+Banashankari,2573,4,2,2,Semi-Furnished,0.5,8500,237.06,1.9,5.0,244.92
+HSR Layout,1250,3,4,1,Semi-Furnished,2.1,10500,143.87,1.0,5.0,149.66
+BTM Layout,1140,2,1,1,Unfurnished,1.5,9000,110.35,1.0,0.0,112.94
+Whitefield,1030,2,1,0,Fully Furnished,1.0,8500,95.08,0.0,10.0,102.92
+Yelahanka,2093,3,9,2,Semi-Furnished,1.8,6000,146.39,1.9,5.0,151.13
+Banashankari,1188,2,6,1,Unfurnished,0.5,8500,115.18,1.0,0.0,113.57
+Jayanagar,1226,2,4,1,Unfurnished,0.8,11000,147.93,1.0,0.0,149.27
+BTM Layout,1764,3,1,2,Unfurnished,1.5,9000,170.61,1.9,0.0,170.75
+Marathahalli,2745,4,8,1,Semi-Furnished,0.6,8000,256.8,1.0,5.0,271.51
+HSR Layout,1174,2,3,2,Fully Furnished,2.1,10500,133.82,1.9,10.0,142.18
+Electronic City,1333,2,6,1,Unfurnished,3.5,6200,92.18,1.0,0.0,93.29
+Electronic City,1687,3,7,2,Semi-Furnished,3.5,6200,117.41,1.9,5.0,128.6
+Electronic City,1427,3,0,1,Semi-Furnished,3.5,6200,90.53,1.0,5.0,99.43
+Koramangala,961,2,2,1,Unfurnished,1.2,14000,144.14,1.0,0.0,152.16
+Marathahalli,659,1,4,0,Unfurnished,0.6,8000,58.29,0.0,0.0,56.85
+Whitefield,1305,2,11,1,Semi-Furnished,1.0,8500,131.58,1.0,5.0,138.22
+Marathahalli,860,2,3,1,Unfurnished,0.6,8000,77.19,1.0,0.0,80.68
+Yelahanka,614,1,2,1,Unfurnished,1.8,6000,39.95,1.0,0.0,39.95
+Electronic City,1286,2,8,2,Unfurnished,3.5,6200,91.58,1.9,0.0,96.45
+Whitefield,2056,3,2,1,Fully Furnished,1.0,8500,188.22,1.0,10.0,198.05
+Whitefield,3056,4,5,1,Semi-Furnished,1.0,8500,293.0,1.0,5.0,289.29
+Koramangala,570,1,4,0,Unfurnished,1.2,14000,86.91,0.0,0.0,82.78
+BTM Layout,905,2,0,1,Unfurnished,1.5,9000,83.84,1.0,0.0,85.71
+Banashankari,3122,4,9,1,Fully Furnished,0.5,8500,309.2,1.0,10.0,318.55
+Whitefield,1357,3,0,0,Unfurnished,1.0,8500,119.55,0.0,0.0,123.42
+Electronic City,926,2,5,1,Semi-Furnished,3.5,6200,65.02,1.0,5.0,74.26
+HSR Layout,1193,2,6,0,Semi-Furnished,2.1,10500,139.93,0.0,5.0,142.89
+Marathahalli,1009,2,2,1,Unfurnished,0.6,8000,88.24,1.0,0.0,87.3
+Electronic City,2051,3,3,1,Semi-Furnished,3.5,6200,137.65,1.0,5.0,140.71
+Whitefield,2808,4,3,1,Unfurnished,1.0,8500,262.05,1.0,0.0,251.37
+Whitefield,1177,2,1,1,Unfurnished,1.0,8500,108.2,1.0,0.0,110.54
+Banashankari,666,1,2,0,Fully Furnished,0.5,8500,61.31,0.0,10.0,74.41
+Jayanagar,1523,3,1,1,Semi-Furnished,0.8,11000,180.98,1.0,5.0,181.09
+Indiranagar,2195,3,3,1,Fully Furnished,0.3,15000,359.83,1.0,10.0,384.57
+Electronic City,495,1,7,1,Semi-Furnished,3.5,6200,34.64,1.0,5.0,39.21
+Koramangala,966,2,10,1,Fully Furnished,1.2,14000,156.47,1.0,10.0,159.51
+Koramangala,1108,2,6,1,Unfurnished,1.2,14000,174.0,1.0,0.0,183.47
+HSR Layout,1002,2,1,0,Semi-Furnished,2.1,10500,112.43,0.0,5.0,112.44
+Koramangala,1924,3,1,1,Semi-Furnished,1.2,14000,287.01,1.0,5.0,297.42
+Yelahanka,566,1,8,0,Semi-Furnished,1.8,6000,39.91,0.0,5.0,44.48
+HSR Layout,897,2,2,1,Unfurnished,2.1,10500,100.98,1.0,0.0,106.61
+Yelahanka,2145,4,0,1,Unfurnished,1.8,6000,133.34,1.0,0.0,137.56
+Indiranagar,1440,3,2,2,Semi-Furnished,0.3,15000,233.07,1.9,5.0,241.86
+Koramangala,1121,2,2,2,Unfurnished,1.2,14000,167.62,1.9,0.0,176.29
+Marathahalli,983,2,1,0,Unfurnished,0.6,8000,86.05,0.0,0.0,83.4
+Jayanagar,846,2,10,1,Semi-Furnished,0.8,11000,109.14,1.0,5.0,110.84
+Marathahalli,802,2,7,1,Unfurnished,0.6,8000,74.33,1.0,0.0,78.89
+Electronic City,1558,3,2,2,Unfurnished,3.5,6200,103.62,1.9,0.0,109.01
+Jayanagar,1861,3,5,1,Unfurnished,0.8,11000,231.09,1.0,0.0,227.31
+Banashankari,1554,3,8,2,Semi-Furnished,0.5,8500,155.63,1.9,5.0,157.88
+Whitefield,1230,2,2,1,Semi-Furnished,1.0,8500,112.93,1.0,5.0,124.33
+Whitefield,981,2,8,1,Unfurnished,1.0,8500,97.96,1.0,0.0,94.23
+Indiranagar,1758,3,0,1,Unfurnished,0.3,15000,269.31,1.0,0.0,262.7
+Banashankari,1132,2,11,1,Unfurnished,0.5,8500,115.14,1.0,0.0,121.44
+Koramangala,1271,2,2,1,Fully Furnished,1.2,14000,189.63,1.0,10.0,195.07
+HSR Layout,1374,3,1,1,Semi-Furnished,2.1,10500,154.57,1.0,5.0,163.51
+Marathahalli,972,2,2,1,Unfurnished,0.6,8000,85.12,1.0,0.0,84.12
+Electronic City,2178,3,4,2,Unfurnished,3.5,6200,145.88,1.9,0.0,152.43
+Marathahalli,672,1,1,0,Semi-Furnished,0.6,8000,58.24,0.0,5.0,62.36
+HSR Layout,984,2,1,1,Fully Furnished,2.1,10500,110.47,1.0,10.0,119.66
+BTM Layout,1117,2,3,2,Semi-Furnished,1.5,9000,110.35,1.9,5.0,114.36
+Marathahalli,1556,3,2,1,Unfurnished,0.6,8000,135.94,1.0,0.0,139.32
+Whitefield,910,2,5,0,Semi-Furnished,1.0,8500,88.59,0.0,5.0,92.84
+HSR Layout,1293,2,1,0,Fully Furnished,2.1,10500,144.18,0.0,10.0,152.14
+Marathahalli,453,1,2,1,Unfurnished,0.6,8000,39.78,1.0,0.0,41.62
+Jayanagar,567,1,9,1,Semi-Furnished,0.8,11000,72.57,1.0,5.0,82.11
+BTM Layout,2093,3,1,1,Fully Furnished,1.5,9000,201.55,1.0,10.0,213.71
+Whitefield,1067,2,6,2,Semi-Furnished,1.0,8500,103.3,1.9,5.0,113.86
+Indiranagar,827,2,3,1,Semi-Furnished,0.3,15000,136.98,1.0,5.0,141.83
+Banashankari,1717,3,1,1,Unfurnished,0.5,8500,158.72,1.0,0.0,165.38
+Whitefield,509,1,2,0,Semi-Furnished,1.0,8500,47.0,0.0,5.0,52.84
+Banashankari,1337,3,2,1,Unfurnished,0.5,8500,124.64,1.0,0.0,120.35
+Yelahanka,1219,3,7,2,Fully Furnished,1.8,6000,84.95,1.9,10.0,101.18
+BTM Layout,1081,2,1,1,Semi-Furnished,1.5,9000,104.8,1.0,5.0,110.83
+Electronic City,1856,3,2,2,Semi-Furnished,3.5,6200,122.56,1.9,5.0,135.77
+Yelahanka,2005,3,3,1,Semi-Furnished,1.8,6000,132.64,1.0,5.0,132.98
+HSR Layout,1106,2,4,1,Unfurnished,2.1,10500,126.25,1.0,0.0,131.64
+Banashankari,1073,2,9,1,Semi-Furnished,0.5,8500,107.34,1.0,5.0,107.8
+Yelahanka,943,2,7,0,Semi-Furnished,1.8,6000,65.19,0.0,5.0,71.08
+Yelahanka,844,2,2,1,Unfurnished,1.8,6000,55.89,1.0,0.0,54.51
+Whitefield,946,2,0,1,Semi-Furnished,1.0,8500,83.2,1.0,5.0,86.2
+HSR Layout,1102,2,0,1,Semi-Furnished,2.1,10500,117.17,1.0,5.0,117.11
+Yelahanka,969,2,5,0,Unfurnished,1.8,6000,66.89,0.0,0.0,67.33
+Koramangala,1718,3,1,2,Fully Furnished,1.2,14000,256.78,1.9,10.0,278.87
+Banashankari,691,1,0,0,Semi-Furnished,0.5,8500,60.37,0.0,5.0,67.11
+BTM Layout,1239,2,0,1,Semi-Furnished,1.5,9000,113.68,1.0,5.0,115.94
+Whitefield,1603,3,0,1,Semi-Furnished,1.0,8500,140.4,1.0,5.0,153.2
+Electronic City,1461,3,5,1,Semi-Furnished,3.5,6200,102.33,1.0,5.0,103.43
+Banashankari,1282,2,7,1,Unfurnished,0.5,8500,124.03,1.0,0.0,120.5
+HSR Layout,1895,3,3,2,Semi-Furnished,2.1,10500,215.64,1.9,5.0,212.88
+BTM Layout,2002,3,2,1,Unfurnished,1.5,9000,192.99,1.0,0.0,199.98
+Electronic City,708,1,1,0,Semi-Furnished,3.5,6200,46.53,0.0,5.0,49.15
+Electronic City,583,1,4,0,Fully Furnished,3.5,6200,39.36,0.0,10.0,49.48
+Electronic City,1862,3,1,1,Semi-Furnished,3.5,6200,122.94,1.0,5.0,129.11
+Banashankari,2145,3,7,2,Unfurnished,0.5,8500,206.96,1.9,0.0,200.87
+Banashankari,1104,2,5,1,Semi-Furnished,0.5,8500,107.27,1.0,5.0,113.15
+Jayanagar,2839,4,1,0,Semi-Furnished,0.8,11000,334.84,0.0,5.0,351.31
+Whitefield,1359,3,1,1,Unfurnished,1.0,8500,126.02,1.0,0.0,122.2
+BTM Layout,2152,3,0,0,Semi-Furnished,1.5,9000,196.74,0.0,5.0,196.41
+Marathahalli,886,2,5,1,Fully Furnished,0.6,8000,81.76,1.0,10.0,90.37
+Electronic City,1323,3,8,1,Fully Furnished,3.5,6200,95.78,1.0,10.0,103.23
+Electronic City,1289,3,2,1,Unfurnished,3.5,6200,86.53,1.0,0.0,85.57
+Indiranagar,645,1,3,0,Unfurnished,0.3,15000,105.93,0.0,0.0,106.49
+Indiranagar,942,2,1,1,Unfurnished,0.3,15000,152.53,1.0,0.0,154.83
+Koramangala,2128,3,2,1,Unfurnished,1.2,14000,316.94,1.0,0.0,322.48
+Whitefield,1273,2,1,1,Unfurnished,1.0,8500,116.77,1.0,0.0,112.61
+Marathahalli,2367,4,7,1,Fully Furnished,0.6,8000,216.2,1.0,10.0,221.51
+Banashankari,1307,2,1,1,Fully Furnished,0.5,8500,120.37,1.0,10.0,128.6
+BTM Layout,1136,2,6,1,Fully Furnished,1.5,9000,115.47,1.0,10.0,129.49
+Yelahanka,1322,3,2,1,Semi-Furnished,1.8,6000,87.34,1.0,5.0,89.89
+Jayanagar,3176,4,6,2,Semi-Furnished,0.8,11000,392.53,1.9,5.0,386.46
+Marathahalli,2003,3,1,1,Unfurnished,0.6,8000,173.64,1.0,0.0,172.03
+Yelahanka,1690,3,1,1,Fully Furnished,1.8,6000,110.35,1.0,10.0,115.55
+Electronic City,820,2,0,0,Semi-Furnished,3.5,6200,52.43,0.0,5.0,55.27
+Electronic City,981,2,2,0,Semi-Furnished,3.5,6200,65.42,0.0,5.0,68.37
+Koramangala,1660,3,1,1,Semi-Furnished,1.2,14000,248.27,1.0,5.0,261.03
+Whitefield,855,2,5,1,Unfurnished,1.0,8500,83.43,1.0,0.0,83.47
+Yelahanka,1656,3,1,1,Fully Furnished,1.8,6000,108.22,1.0,10.0,116.17
+Indiranagar,491,1,2,0,Semi-Furnished,0.3,15000,79.43,0.0,5.0,88.1
+BTM Layout,889,2,6,2,Fully Furnished,1.5,9000,91.08,1.9,10.0,104.71
+Whitefield,1167,2,3,1,Unfurnished,1.0,8500,109.45,1.0,0.0,111.18
+Indiranagar,1522,3,1,1,Fully Furnished,0.3,15000,246.07,1.0,10.0,260.74
+Whitefield,1427,3,1,2,Unfurnished,1.0,8500,132.08,1.9,0.0,135.73
+Yelahanka,1198,2,4,1,Semi-Furnished,1.8,6000,79.59,1.0,5.0,86.6
+Marathahalli,1802,3,4,2,Semi-Furnished,0.6,8000,159.82,1.9,5.0,165.52
+Indiranagar,2001,4,0,2,Fully Furnished,0.3,15000,307.42,1.9,10.0,306.84
+Koramangala,2075,4,1,2,Semi-Furnished,1.2,14000,310.73,1.9,5.0,306.69
+Koramangala,1314,3,0,2,Fully Furnished,1.2,14000,187.63,1.9,10.0,200.44
+Whitefield,2098,3,0,1,Semi-Furnished,1.0,8500,182.37,1.0,5.0,186.04
+Marathahalli,895,2,3,1,Fully Furnished,0.6,8000,80.2,1.0,10.0,86.75
+Whitefield,1920,3,0,1,Unfurnished,1.0,8500,167.28,1.0,0.0,169.86
+Banashankari,1556,3,1,2,Semi-Furnished,0.5,8500,144.28,1.9,5.0,145.55
+Marathahalli,1233,2,5,0,Fully Furnished,0.6,8000,112.48,0.0,10.0,122.23
+Marathahalli,1350,2,2,1,Semi-Furnished,0.6,8000,116.99,1.0,5.0,126.34
+Koramangala,845,2,5,0,Fully Furnished,1.2,14000,133.48,0.0,10.0,144.03
+Indiranagar,2940,4,1,1,Semi-Furnished,0.3,15000,472.48,1.0,5.0,457.23
+Electronic City,2146,3,3,2,Unfurnished,3.5,6200,143.81,1.9,0.0,146.85
+Electronic City,951,2,3,1,Fully Furnished,3.5,6200,64.78,1.0,10.0,72.75
+Whitefield,1876,3,2,1,Unfurnished,1.0,8500,172.16,1.0,0.0,174.4
+Marathahalli,805,2,8,1,Semi-Furnished,0.6,8000,76.72,1.0,5.0,79.43
+BTM Layout,1066,2,5,1,Semi-Furnished,1.5,9000,108.56,1.0,5.0,116.78
+Banashankari,1115,2,6,1,Semi-Furnished,0.5,8500,108.31,1.0,5.0,108.9
+Whitefield,554,1,10,0,Unfurnished,1.0,8500,55.1,0.0,0.0,55.58
+Yelahanka,1094,2,4,0,Semi-Furnished,1.8,6000,72.95,0.0,5.0,77.3
+Marathahalli,842,2,5,1,Unfurnished,0.6,8000,77.87,1.0,0.0,78.28
+HSR Layout,1807,3,3,2,Unfurnished,2.1,10500,205.85,1.9,0.0,205.57
+Banashankari,1182,2,2,1,Semi-Furnished,0.5,8500,109.16,1.0,5.0,115.59
+Banashankari,1080,2,2,1,Semi-Furnished,0.5,8500,100.01,1.0,5.0,110.21
+Jayanagar,1710,3,8,1,Semi-Furnished,0.8,11000,218.82,1.0,5.0,222.92
+Jayanagar,2265,4,5,2,Unfurnished,0.8,11000,281.84,1.9,0.0,287.53
+Banashankari,1010,2,5,1,Fully Furnished,0.5,8500,98.42,1.0,10.0,108.82
+HSR Layout,934,2,0,1,Semi-Furnished,2.1,10500,99.76,1.0,5.0,102.33
+HSR Layout,1056,2,4,1,Semi-Furnished,2.1,10500,120.69,1.0,5.0,130.98
+Jayanagar,1253,2,2,1,Semi-Furnished,0.8,11000,148.15,1.0,5.0,155.21
+Whitefield,1220,3,3,0,Fully Furnished,1.0,8500,115.88,0.0,10.0,122.12
+Koramangala,658,1,2,0,Unfurnished,1.2,14000,98.11,0.0,0.0,101.38
+Whitefield,688,1,7,1,Unfurnished,1.0,8500,66.13,1.0,0.0,64.35
+Electronic City,1612,3,6,0,Semi-Furnished,3.5,6200,112.41,0.0,5.0,118.27
+Whitefield,1641,3,8,1,Fully Furnished,1.0,8500,163.28,1.0,10.0,168.3
+Marathahalli,2048,3,1,2,Semi-Furnished,0.6,8000,177.43,1.9,5.0,177.73
+Whitefield,1288,3,7,1,Unfurnished,1.0,8500,125.66,1.0,0.0,129.57
+Electronic City,2063,3,6,1,Semi-Furnished,3.5,6200,142.5,1.0,5.0,145.27
+Yelahanka,1698,3,6,2,Unfurnished,1.8,6000,116.39,1.9,0.0,122.81
+HSR Layout,1944,3,1,1,Unfurnished,2.1,10500,216.76,1.0,0.0,217.53
+Banashankari,1909,3,1,2,Semi-Furnished,0.5,8500,175.94,1.9,5.0,176.62
+Koramangala,1817,3,7,1,Unfurnished,1.2,14000,284.87,1.0,0.0,285.46
+Marathahalli,1633,3,1,1,Semi-Furnished,0.6,8000,142.44,1.0,5.0,150.6
+Electronic City,1480,3,2,1,Semi-Furnished,3.5,6200,98.67,1.0,5.0,109.1
+Yelahanka,1506,3,6,1,Unfurnished,1.8,6000,103.79,1.0,0.0,107.27
+Jayanagar,1358,3,0,2,Unfurnished,0.8,11000,153.79,1.9,0.0,157.61
+Yelahanka,1152,2,1,2,Fully Furnished,1.8,6000,75.15,1.9,10.0,83.94
+Electronic City,1005,2,6,1,Semi-Furnished,3.5,6200,70.29,1.0,5.0,79.48
+Indiranagar,1258,3,9,0,Unfurnished,0.3,15000,220.55,0.0,0.0,222.65
+BTM Layout,1019,2,2,1,Unfurnished,1.5,9000,98.97,1.0,0.0,104.97
+Marathahalli,2899,4,3,2,Unfurnished,0.6,8000,255.78,1.9,0.0,251.19
+Whitefield,1738,3,1,2,Semi-Furnished,1.0,8500,159.84,1.9,5.0,158.73
+Banashankari,2031,4,0,2,Semi-Furnished,0.5,8500,179.04,1.9,5.0,194.05
+Whitefield,1865,3,4,0,Semi-Furnished,1.0,8500,174.6,0.0,5.0,183.73
+HSR Layout,853,2,1,1,Unfurnished,2.1,10500,96.18,1.0,0.0,92.94
+Jayanagar,1302,3,3,1,Semi-Furnished,0.8,11000,158.51,1.0,5.0,163.03
+Whitefield,1354,3,0,1,Unfurnished,1.0,8500,119.29,1.0,0.0,118.44
+Electronic City,2087,3,8,1,Unfurnished,3.5,6200,148.22,1.0,0.0,146.22
+Yelahanka,952,2,2,1,Semi-Furnished,1.8,6000,62.65,1.0,5.0,70.25
+Banashankari,1740,3,5,0,Semi-Furnished,0.5,8500,168.82,0.0,5.0,166.2
+Yelahanka,1169,2,2,2,Fully Furnished,1.8,6000,76.21,1.9,10.0,84.06
+Yelahanka,1168,2,1,1,Fully Furnished,1.8,6000,76.15,1.0,10.0,86.83
+Jayanagar,1051,2,6,0,Fully Furnished,0.8,11000,131.02,0.0,10.0,137.41
+Banashankari,1153,2,9,1,Unfurnished,0.5,8500,115.09,1.0,0.0,113.62
+Yelahanka,1225,3,8,2,Unfurnished,1.8,6000,87.78,1.9,0.0,92.4
+Electronic City,2733,4,5,2,Unfurnished,3.5,6200,188.82,1.9,0.0,198.12
+Koramangala,1467,3,1,2,Unfurnished,1.2,14000,219.95,1.9,0.0,213.16
+Yelahanka,2040,3,5,1,Semi-Furnished,1.8,6000,138.84,1.0,5.0,140.03
+Electronic City,1310,2,0,1,Semi-Furnished,3.5,6200,82.01,1.0,5.0,87.42
+HSR Layout,1857,3,4,2,Unfurnished,2.1,10500,211.41,1.9,0.0,209.76
+Jayanagar,2044,3,10,2,Semi-Furnished,0.8,11000,260.57,1.9,5.0,265.15
+BTM Layout,2198,3,2,2,Semi-Furnished,1.5,9000,211.42,1.9,5.0,209.72
+BTM Layout,925,2,1,1,Unfurnished,1.5,9000,90.13,1.0,0.0,89.22
+Marathahalli,2612,4,9,1,Semi-Furnished,0.6,8000,244.69,1.0,5.0,257.8
+HSR Layout,1636,3,4,1,Fully Furnished,2.1,10500,186.82,1.0,10.0,189.38
+Jayanagar,934,2,8,1,Semi-Furnished,0.8,11000,120.14,1.0,5.0,121.36
+HSR Layout,1264,2,2,2,Semi-Furnished,2.1,10500,141.01,1.9,5.0,148.5
+Marathahalli,943,2,6,1,Unfurnished,0.6,8000,86.81,1.0,0.0,89.97
+Electronic City,3084,4,1,2,Unfurnished,3.5,6200,202.14,1.9,0.0,208.67
+Koramangala,1015,2,5,1,Semi-Furnished,1.2,14000,159.67,1.0,5.0,161.76
+Marathahalli,987,2,2,0,Semi-Furnished,0.6,8000,86.39,0.0,5.0,92.27
+BTM Layout,1761,3,8,1,Semi-Furnished,1.5,9000,183.95,1.0,5.0,195.2
+Jayanagar,1665,3,0,1,Unfurnished,0.8,11000,187.54,1.0,0.0,193.68
+Jayanagar,2197,4,2,1,Unfurnished,0.8,11000,260.55,1.0,0.0,266.99
+Indiranagar,1284,2,1,1,Semi-Furnished,0.3,15000,206.75,1.0,5.0,204.12
+Koramangala,820,2,6,1,Semi-Furnished,1.2,14000,129.63,1.0,5.0,128.93
+Banashankari,1347,3,6,2,Semi-Furnished,0.5,8500,131.82,1.9,5.0,145.21
+Koramangala,852,2,0,1,Unfurnished,1.2,14000,121.74,1.0,0.0,116.65
+Whitefield,952,2,0,1,Unfurnished,1.0,8500,83.71,1.0,0.0,82.97
+Indiranagar,2035,3,0,2,Semi-Furnished,0.3,15000,311.04,1.9,5.0,306.13
+BTM Layout,1161,2,0,1,Semi-Furnished,1.5,9000,106.71,1.0,5.0,116.57
+BTM Layout,1228,2,1,2,Unfurnished,1.5,9000,118.63,1.9,0.0,118.45
+Jayanagar,893,2,3,1,Unfurnished,0.8,11000,108.62,1.0,0.0,105.29
+HSR Layout,946,2,1,1,Semi-Furnished,2.1,10500,106.32,1.0,5.0,114.19
+Electronic City,2029,3,4,2,Semi-Furnished,3.5,6200,136.23,1.9,5.0,146.3
+Marathahalli,1318,2,8,2,Semi-Furnished,0.6,8000,123.44,1.9,5.0,124.3
+Whitefield,1872,4,3,2,Semi-Furnished,1.0,8500,176.84,1.9,5.0,182.26
+Electronic City,1528,3,1,2,Unfurnished,3.5,6200,101.72,1.9,0.0,100.75
+BTM Layout,1690,3,3,2,Fully Furnished,1.5,9000,166.92,1.9,10.0,171.2
+Electronic City,2190,3,5,0,Fully Furnished,3.5,6200,150.98,0.0,10.0,163.35
+Whitefield,1647,3,6,2,Semi-Furnished,1.0,8500,159.31,1.9,5.0,160.79
+Koramangala,1588,3,4,2,Semi-Furnished,1.2,14000,242.46,1.9,5.0,244.4
+Whitefield,935,2,3,1,Unfurnished,1.0,8500,88.33,1.0,0.0,92.06
+HSR Layout,1250,2,0,1,Unfurnished,2.1,10500,132.51,1.0,0.0,130.5
+Yelahanka,1576,3,5,1,Semi-Furnished,1.8,6000,108.38,1.0,5.0,117.54
+Whitefield,905,2,7,1,Unfurnished,1.0,8500,88.12,1.0,0.0,91.27
+Marathahalli,1538,3,3,2,Unfurnished,0.6,8000,137.12,1.9,0.0,137.7
+BTM Layout,1280,2,2,0,Unfurnished,1.5,9000,123.52,0.0,0.0,120.51
+Koramangala,1055,2,8,0,Unfurnished,1.2,14000,170.57,0.0,0.0,169.97
+Marathahalli,1777,3,4,1,Fully Furnished,0.6,8000,157.67,1.0,10.0,160.5
+Whitefield,978,2,0,1,Semi-Furnished,1.0,8500,85.91,1.0,5.0,94.19
+Electronic City,1790,3,5,1,Semi-Furnished,3.5,6200,124.29,1.0,5.0,124.92
+Jayanagar,2141,3,3,1,Semi-Furnished,0.8,11000,257.54,1.0,5.0,269.63
+HSR Layout,1891,3,4,0,Fully Furnished,2.1,10500,215.19,0.0,10.0,232.61
+HSR Layout,1335,2,4,1,Fully Furnished,2.1,10500,151.73,1.0,10.0,160.9
+BTM Layout,1148,2,4,1,Semi-Furnished,1.5,9000,113.33,1.0,5.0,122.12
+Yelahanka,670,1,3,0,Unfurnished,1.8,6000,44.32,0.0,0.0,44.45
+Marathahalli,1893,3,6,2,Semi-Furnished,0.6,8000,172.58,1.9,5.0,179.77
+Jayanagar,939,2,7,1,Semi-Furnished,0.8,11000,117.41,1.0,5.0,122.36
+Marathahalli,3150,4,3,0,Semi-Furnished,0.6,8000,277.37,0.0,5.0,268.59
+Whitefield,1259,3,1,2,Unfurnished,1.0,8500,117.09,1.9,0.0,120.33
+Electronic City,1192,2,3,1,Unfurnished,3.5,6200,80.4,1.0,0.0,77.7
+Jayanagar,500,1,8,0,Unfurnished,0.8,11000,64.19,0.0,0.0,65.22
+Whitefield,1514,3,1,1,Unfurnished,1.0,8500,139.85,1.0,0.0,140.74
+Electronic City,1331,3,1,2,Semi-Furnished,3.5,6200,89.2,1.9,5.0,94.39
+Koramangala,1218,2,2,1,Semi-Furnished,1.2,14000,181.85,1.0,5.0,182.06
+Electronic City,1938,3,2,1,Unfurnished,3.5,6200,127.77,1.0,0.0,123.89
+Electronic City,1103,2,1,0,Fully Furnished,3.5,6200,73.17,0.0,10.0,86.28
+BTM Layout,1238,3,4,2,Semi-Furnished,1.5,9000,123.56,1.9,5.0,131.73
+Whitefield,1290,2,0,1,Unfurnished,1.0,8500,112.37,1.0,0.0,109.96
+Electronic City,1210,2,2,1,Fully Furnished,3.5,6200,79.97,1.0,10.0,92.7
+Marathahalli,713,1,5,1,Fully Furnished,0.6,8000,64.79,1.0,10.0,75.45
+HSR Layout,1343,2,2,1,Semi-Furnished,2.1,10500,149.63,1.0,5.0,160.19
+HSR Layout,2031,3,1,0,Fully Furnished,2.1,10500,226.25,0.0,10.0,237.71
+Marathahalli,1287,3,5,1,Unfurnished,0.6,8000,118.93,1.0,0.0,114.82
+Marathahalli,547,1,9,0,Fully Furnished,0.6,8000,51.52,0.0,10.0,61.39
+HSR Layout,2956,4,4,2,Unfurnished,2.1,10500,335.29,1.9,0.0,353.07
+Whitefield,2094,3,1,2,Semi-Furnished,1.0,8500,191.61,1.9,5.0,189.17
+HSR Layout,892,2,4,1,Semi-Furnished,2.1,10500,102.44,1.0,5.0,109.03
+Whitefield,2119,3,10,1,Fully Furnished,1.0,8500,209.35,1.0,10.0,229.01
+Koramangala,1118,2,1,0,Unfurnished,1.2,14000,167.18,0.0,0.0,170.14
+Yelahanka,1927,3,4,2,Semi-Furnished,1.8,6000,127.67,1.9,5.0,137.18
+HSR Layout,591,1,1,0,Fully Furnished,2.1,10500,66.03,0.0,10.0,75.69
+Whitefield,1284,3,4,1,Unfurnished,1.0,8500,121.71,1.0,0.0,117.6
+BTM Layout,949,2,1,1,Fully Furnished,1.5,9000,92.39,1.0,10.0,105.42
+Jayanagar,1283,2,1,1,Semi-Furnished,0.8,11000,151.62,1.0,5.0,164.27
+Yelahanka,1108,2,4,1,Fully Furnished,1.8,6000,73.85,1.0,10.0,83.84
+Jayanagar,3046,4,6,2,Unfurnished,0.8,11000,376.73,1.9,0.0,360.22
+BTM Layout,1884,4,6,0,Unfurnished,1.5,9000,192.63,0.0,0.0,195.35
+Electronic City,1297,2,3,1,Unfurnished,3.5,6200,87.21,1.0,0.0,87.35
+Jayanagar,1170,2,4,1,Semi-Furnished,0.8,11000,141.32,1.0,5.0,140.71
+Whitefield,1296,2,5,2,Semi-Furnished,1.0,8500,124.76,1.9,5.0,125.68
+Banashankari,1448,3,0,2,Unfurnished,0.5,8500,127.87,1.9,0.0,126.3
+HSR Layout,525,1,0,0,Semi-Furnished,2.1,10500,55.89,0.0,5.0,61.18
+HSR Layout,2941,4,2,2,Unfurnished,2.1,10500,327.08,1.9,0.0,330.18
+Koramangala,1852,3,10,1,Semi-Furnished,1.2,14000,298.56,1.0,5.0,310.82
+Banashankari,1327,2,1,2,Unfurnished,0.5,8500,122.16,1.9,0.0,122.73
+Yelahanka,920,2,0,1,Fully Furnished,1.8,6000,57.61,1.0,10.0,68.88
+Jayanagar,1138,2,2,1,Unfurnished,0.8,11000,134.85,1.0,0.0,132.19
+Banashankari,1446,3,1,1,Unfurnished,0.5,8500,134.42,1.0,0.0,136.74
+Whitefield,1306,3,8,1,Semi-Furnished,1.0,8500,130.99,1.0,5.0,133.4
+Electronic City,2626,4,0,1,Fully Furnished,3.5,6200,164.38,1.0,10.0,170.31
+Yelahanka,3126,4,2,2,Semi-Furnished,1.8,6000,201.69,1.9,5.0,209.74
+Electronic City,1917,3,4,1,Semi-Furnished,3.5,6200,128.97,1.0,5.0,134.73
+Electronic City,1447,3,2,1,Unfurnished,3.5,6200,96.57,1.0,0.0,101.18
+BTM Layout,1853,4,5,2,Semi-Furnished,1.5,9000,189.57,1.9,5.0,197.68
+Marathahalli,1422,3,3,2,Unfurnished,0.6,8000,127.14,1.9,0.0,134.94
+Koramangala,1609,3,4,2,Unfurnished,1.2,14000,245.6,1.9,0.0,235.81
+Electronic City,1101,2,3,0,Unfurnished,3.5,6200,74.5,0.0,0.0,75.5
+Koramangala,1188,2,1,2,Semi-Furnished,1.2,14000,177.45,1.9,5.0,190.52
+Marathahalli,1448,3,2,1,Semi-Furnished,0.6,8000,126.84,1.0,5.0,131.05
+Banashankari,3117,4,4,2,Unfurnished,0.5,8500,291.56,1.9,0.0,291.0
+Whitefield,1016,2,3,1,Unfurnished,1.0,8500,95.7,1.0,0.0,97.16
+HSR Layout,1079,2,1,1,Unfurnished,2.1,10500,120.83,1.0,0.0,117.09
+HSR Layout,2956,4,1,2,Semi-Furnished,2.1,10500,328.72,1.9,5.0,338.52
+BTM Layout,1944,3,2,1,Fully Furnished,1.5,9000,187.54,1.0,10.0,192.2
+Indiranagar,2081,3,1,1,Semi-Furnished,0.3,15000,334.7,1.0,5.0,338.05
+BTM Layout,1913,4,6,2,Unfurnished,1.5,9000,195.5,1.9,0.0,190.73
+Whitefield,522,1,5,0,Fully Furnished,1.0,8500,50.57,0.0,10.0,62.98
+Electronic City,530,1,3,0,Semi-Furnished,3.5,6200,35.92,0.0,5.0,39.55
+HSR Layout,709,1,0,0,Unfurnished,2.1,10500,74.96,0.0,0.0,73.98
+Electronic City,2113,3,1,2,Unfurnished,3.5,6200,138.89,1.9,0.0,139.54
+Electronic City,1087,2,6,2,Semi-Furnished,3.5,6200,75.76,1.9,5.0,86.57
+Indiranagar,1329,2,2,1,Unfurnished,0.3,15000,213.88,1.0,0.0,204.59
+Yelahanka,1999,3,7,1,Unfurnished,1.8,6000,136.15,1.0,0.0,138.98
+Banashankari,2942,4,8,2,Unfurnished,0.5,8500,291.77,1.9,0.0,293.94
+Yelahanka,1007,2,3,2,Semi-Furnished,1.8,6000,67.41,1.9,5.0,76.74
+Jayanagar,852,2,1,2,Unfurnished,0.8,11000,101.75,1.9,0.0,99.14
+HSR Layout,1207,3,1,2,Semi-Furnished,2.1,10500,136.35,1.9,5.0,147.03
+Jayanagar,2030,3,2,2,Semi-Furnished,0.8,11000,239.65,1.9,5.0,250.3
+BTM Layout,1325,2,6,1,Fully Furnished,1.5,9000,134.14,1.0,10.0,139.96
+Whitefield,1478,3,3,1,Fully Furnished,1.0,8500,139.37,1.0,10.0,152.29
+Electronic City,464,1,2,0,Semi-Furnished,3.5,6200,31.02,0.0,5.0,37.69
+Yelahanka,1166,2,0,1,Semi-Furnished,1.8,6000,72.22,1.0,5.0,81.79
+BTM Layout,1901,3,3,2,Semi-Furnished,1.5,9000,187.16,1.9,5.0,200.1
+Jayanagar,1875,3,3,1,Semi-Furnished,0.8,11000,226.14,1.0,5.0,228.54
+Whitefield,1080,2,0,1,Unfurnished,1.0,8500,94.56,1.0,0.0,97.13
+Electronic City,1897,3,4,0,Fully Furnished,3.5,6200,127.67,0.0,10.0,135.35
+Electronic City,675,1,3,0,Unfurnished,3.5,6200,45.32,0.0,0.0,43.33
+Whitefield,1018,2,4,0,Semi-Furnished,1.0,8500,95.89,0.0,5.0,102.77
+Whitefield,652,1,3,0,Unfurnished,1.0,8500,60.96,0.0,0.0,63.86
+Whitefield,1217,3,3,0,Unfurnished,1.0,8500,115.61,0.0,0.0,120.5
+Whitefield,2143,4,4,2,Fully Furnished,1.0,8500,201.51,1.9,10.0,217.04
+Banashankari,915,2,2,1,Semi-Furnished,0.5,8500,85.22,1.0,5.0,93.21
+Marathahalli,1046,2,3,1,Semi-Furnished,0.6,8000,93.19,1.0,5.0,99.59
+Electronic City,1481,3,2,1,Unfurnished,3.5,6200,98.73,1.0,0.0,97.26
+Indiranagar,1121,2,1,1,Semi-Furnished,0.3,15000,180.91,1.0,5.0,183.17
+Indiranagar,2575,4,0,1,Semi-Furnished,0.3,15000,393.88,1.0,5.0,415.29
+Whitefield,1914,4,5,2,Semi-Furnished,1.0,8500,185.98,1.9,5.0,202.19
+Koramangala,1841,3,1,1,Semi-Furnished,1.2,14000,274.83,1.0,5.0,273.37
+Jayanagar,534,1,6,0,Fully Furnished,0.8,11000,66.54,0.0,10.0,79.76
+Yelahanka,1299,2,1,1,Unfurnished,1.8,6000,84.34,1.0,0.0,86.78
+HSR Layout,2386,4,5,1,Fully Furnished,2.1,10500,279.86,1.0,10.0,282.69
+Marathahalli,1145,2,1,1,Fully Furnished,0.6,8000,99.71,1.0,10.0,112.28
+BTM Layout,1176,2,2,1,Semi-Furnished,1.5,9000,113.74,1.0,5.0,125.21
+HSR Layout,1926,3,4,1,Semi-Furnished,2.1,10500,219.09,1.0,5.0,235.58
+BTM Layout,998,2,2,2,Fully Furnished,1.5,9000,97.0,1.9,10.0,108.48
+HSR Layout,1559,3,5,2,Fully Furnished,2.1,10500,183.49,1.9,10.0,190.24
+BTM Layout,1442,3,6,0,Semi-Furnished,1.5,9000,147.34,0.0,5.0,150.34
+BTM Layout,1736,3,10,0,Semi-Furnished,1.5,9000,181.41,0.0,5.0,186.55
+BTM Layout,2567,4,1,1,Unfurnished,1.5,9000,247.7,1.0,0.0,254.04
+HSR Layout,922,2,0,1,Unfurnished,2.1,10500,98.52,1.0,0.0,98.33
+Whitefield,2139,3,1,1,Semi-Furnished,1.0,8500,195.63,1.0,5.0,198.91
+HSR Layout,1787,3,1,1,Semi-Furnished,2.1,10500,199.63,1.0,5.0,211.13
+HSR Layout,1020,2,2,2,Semi-Furnished,2.1,10500,114.39,1.9,5.0,125.26
+BTM Layout,1764,3,4,1,Fully Furnished,1.5,9000,174.02,1.0,10.0,183.77
+HSR Layout,647,1,2,1,Semi-Furnished,2.1,10500,72.14,1.0,5.0,81.32
+Marathahalli,1026,2,5,0,Semi-Furnished,0.6,8000,94.16,0.0,5.0,99.99
+Banashankari,2912,4,3,2,Unfurnished,0.5,8500,272.81,1.9,0.0,274.83
+Whitefield,1012,2,2,1,Fully Furnished,1.0,8500,93.47,1.0,10.0,100.19
+HSR Layout,1170,2,3,0,Semi-Furnished,2.1,10500,133.37,0.0,5.0,144.53
+Koramangala,1772,3,3,2,Fully Furnished,1.2,14000,270.0,1.9,10.0,285.08
+Banashankari,1952,3,8,1,Semi-Furnished,0.5,8500,194.18,1.0,5.0,200.09
+Marathahalli,1975,4,1,2,Unfurnished,0.6,8000,172.86,1.9,0.0,171.47
+Koramangala,2612,4,8,1,Semi-Furnished,1.2,14000,420.68,1.0,5.0,440.78
+BTM Layout,3193,4,4,1,Unfurnished,1.5,9000,312.7,1.0,0.0,309.72
+BTM Layout,1395,3,2,2,Unfurnished,1.5,9000,135.9,1.9,0.0,139.95
+Yelahanka,1901,3,2,1,Unfurnished,1.8,6000,123.54,1.0,0.0,121.44
+Indiranagar,1163,2,1,1,Fully Furnished,0.3,15000,187.56,1.0,10.0,201.5
+Yelahanka,1305,3,5,1,Fully Furnished,1.8,6000,90.59,1.0,10.0,104.99
+Electronic City,3105,4,2,2,Unfurnished,3.5,6200,203.47,1.9,0.0,208.89
+Electronic City,1188,2,5,1,Fully Furnished,3.5,6200,82.5,1.0,10.0,97.05
+Marathahalli,2086,3,2,0,Unfurnished,0.6,8000,180.63,0.0,0.0,186.32
+Yelahanka,1282,2,7,0,Fully Furnished,1.8,6000,87.44,0.0,10.0,98.42
+Yelahanka,1799,3,0,2,Unfurnished,1.8,6000,111.3,1.9,0.0,113.23
+BTM Layout,1878,3,2,1,Fully Furnished,1.5,9000,181.33,1.0,10.0,188.67
+Marathahalli,1901,3,2,1,Unfurnished,0.6,8000,165.04,1.0,0.0,165.93
+Koramangala,1200,3,2,1,Semi-Furnished,1.2,14000,180.78,1.0,5.0,188.77
+BTM Layout,1787,3,1,1,Unfurnished,1.5,9000,172.77,1.0,0.0,169.92
+Electronic City,1848,3,2,1,Semi-Furnished,3.5,6200,122.05,1.0,5.0,121.71
+Whitefield,1796,3,3,2,Unfurnished,1.0,8500,168.32,1.9,0.0,178.68
+Indiranagar,1802,3,1,0,Semi-Furnished,0.3,15000,290.46,0.0,5.0,287.45
+Whitefield,456,1,1,0,Semi-Furnished,1.0,8500,42.27,0.0,5.0,45.62
+Whitefield,1323,2,2,1,Semi-Furnished,1.0,8500,121.23,1.0,5.0,125.55
+Banashankari,1994,3,0,1,Unfurnished,0.5,8500,174.38,1.0,0.0,180.92
+BTM Layout,816,2,2,0,Unfurnished,1.5,9000,79.88,0.0,0.0,81.13
+Yelahanka,2154,3,11,1,Semi-Furnished,1.8,6000,153.29,1.0,5.0,152.49
+Marathahalli,1189,2,5,1,Semi-Furnished,0.6,8000,108.59,1.0,5.0,112.49
+Whitefield,1239,2,2,0,Unfurnished,1.0,8500,113.73,0.0,0.0,109.0
+BTM Layout,991,2,3,1,Fully Furnished,1.5,9000,98.27,1.0,10.0,109.48
+Electronic City,1613,3,1,2,Fully Furnished,3.5,6200,107.12,1.9,10.0,113.41
+BTM Layout,833,2,4,1,Fully Furnished,1.5,9000,83.11,1.0,10.0,92.91
+Whitefield,1010,2,10,1,Semi-Furnished,1.0,8500,100.76,1.0,5.0,111.3
+Jayanagar,833,2,1,1,Semi-Furnished,0.8,11000,99.55,1.0,5.0,105.06
+Banashankari,1526,3,3,2,Fully Furnished,0.5,8500,144.42,1.9,10.0,152.21
+Banashankari,1033,2,5,1,Unfurnished,0.5,8500,100.59,1.0,0.0,102.9
+Whitefield,833,2,1,1,Fully Furnished,1.0,8500,77.5,1.0,10.0,89.49
+Koramangala,1935,3,4,1,Unfurnished,1.2,14000,294.39,1.0,0.0,300.0
+Yelahanka,805,2,3,1,Semi-Furnished,1.8,6000,54.52,1.0,5.0,58.01
+Yelahanka,743,1,3,0,Semi-Furnished,1.8,6000,48.98,0.0,5.0,56.09
+Whitefield,1543,3,2,1,Unfurnished,1.0,8500,142.44,1.0,0.0,137.24
+Marathahalli,1301,2,3,1,Semi-Furnished,0.6,8000,115.12,1.0,5.0,122.47
+Yelahanka,964,2,10,1,Unfurnished,1.8,6000,68.47,1.0,0.0,66.43
+Yelahanka,978,2,2,1,Semi-Furnished,1.8,6000,64.27,1.0,5.0,73.07
+Indiranagar,959,2,1,1,Unfurnished,0.3,15000,155.22,1.0,0.0,154.34
+Marathahalli,1242,2,2,1,Fully Furnished,0.6,8000,107.89,1.0,10.0,118.29
+Whitefield,539,1,1,1,Semi-Furnished,1.0,8500,49.68,1.0,5.0,53.81
+Electronic City,1582,3,5,0,Unfurnished,3.5,6200,110.41,0.0,0.0,106.44
+BTM Layout,985,2,6,1,Fully Furnished,1.5,9000,100.56,1.0,10.0,107.83
+BTM Layout,1504,3,2,2,Unfurnished,1.5,9000,146.15,1.9,0.0,146.8
+Marathahalli,1179,2,0,1,Unfurnished,0.6,8000,97.45,1.0,0.0,96.17
+Marathahalli,1817,3,0,0,Fully Furnished,0.6,8000,150.05,0.0,10.0,161.45
+Yelahanka,1040,2,1,1,Fully Furnished,1.8,6000,68.15,1.0,10.0,77.71
+BTM Layout,1492,3,3,2,Semi-Furnished,1.5,9000,147.93,1.9,5.0,160.75
+Electronic City,1693,3,0,2,Semi-Furnished,3.5,6200,106.59,1.9,5.0,117.59
+Koramangala,1284,2,4,1,Unfurnished,1.2,14000,195.36,1.0,0.0,200.28
+Koramangala,1252,2,2,1,Semi-Furnished,1.2,14000,186.84,1.0,5.0,200.58
+Indiranagar,1608,3,2,2,Unfurnished,0.3,15000,259.7,1.9,0.0,261.43
+Electronic City,1420,3,2,2,Semi-Furnished,3.5,6200,94.85,1.9,5.0,97.76
+HSR Layout,1712,3,3,2,Unfurnished,2.1,10500,195.28,1.9,0.0,195.15
+Marathahalli,502,1,6,0,Unfurnished,0.6,8000,46.11,0.0,0.0,44.71
+Marathahalli,1370,3,4,0,Fully Furnished,0.6,8000,122.67,0.0,10.0,135.02
+Marathahalli,1939,3,3,2,Fully Furnished,0.6,8000,171.6,1.9,10.0,181.13
+Marathahalli,1011,2,3,1,Unfurnished,0.6,8000,90.18,1.0,0.0,93.2
+Yelahanka,1275,2,3,0,Unfurnished,1.8,6000,84.5,0.0,0.0,80.36
+Koramangala,1272,2,1,1,Unfurnished,1.2,14000,189.77,1.0,0.0,189.91
+HSR Layout,2125,3,4,0,Semi-Furnished,2.1,10500,241.23,0.0,5.0,234.74
+Indiranagar,1225,3,5,1,Unfurnished,0.3,15000,208.93,1.0,0.0,201.59
+BTM Layout,924,2,0,1,Semi-Furnished,1.5,9000,85.54,1.0,5.0,91.15
+Marathahalli,708,1,2,0,Semi-Furnished,0.6,8000,61.28,0.0,5.0,69.16
+Indiranagar,1018,2,7,2,Unfurnished,0.3,15000,172.8,1.9,0.0,166.0
+HSR Layout,1086,2,0,1,Semi-Furnished,2.1,10500,115.51,1.0,5.0,126.98
+BTM Layout,1328,2,6,1,Semi-Furnished,1.5,9000,134.44,1.0,5.0,137.25
+Whitefield,1691,3,1,0,Unfurnished,1.0,8500,155.65,0.0,0.0,152.41
+Whitefield,907,2,0,0,Unfurnished,1.0,8500,79.89,0.0,0.0,81.74
+Electronic City,2544,4,6,2,Fully Furnished,3.5,6200,176.21,1.9,10.0,184.95
+Indiranagar,2707,4,6,2,Unfurnished,0.3,15000,457.31,1.9,0.0,466.2
+HSR Layout,1995,3,8,1,Fully Furnished,2.1,10500,240.11,1.0,10.0,242.46
+BTM Layout,1982,3,2,0,Unfurnished,1.5,9000,191.11,0.0,0.0,192.29
+Electronic City,728,1,2,0,Semi-Furnished,3.5,6200,47.8,0.0,5.0,51.15
+HSR Layout,1646,3,0,2,Fully Furnished,2.1,10500,175.03,1.9,10.0,188.35
+Indiranagar,1375,3,3,1,Semi-Furnished,0.3,15000,227.22,1.0,5.0,227.85
+Whitefield,1176,2,7,0,Semi-Furnished,1.0,8500,113.51,0.0,5.0,121.51
+Whitefield,1857,4,5,1,Semi-Furnished,1.0,8500,180.64,1.0,5.0,179.96
+HSR Layout,1348,3,10,1,Semi-Furnished,2.1,10500,163.87,1.0,5.0,163.24
+Koramangala,963,2,5,0,Fully Furnished,1.2,14000,151.66,0.0,10.0,167.46
+Electronic City,1222,2,0,1,Fully Furnished,3.5,6200,76.7,1.0,10.0,90.26
+BTM Layout,1095,2,0,1,Semi-Furnished,1.5,9000,100.81,1.0,5.0,104.46
+Electronic City,1432,3,3,2,Fully Furnished,3.5,6200,97.53,1.9,10.0,108.54
+Yelahanka,725,1,3,0,Unfurnished,1.8,6000,47.83,0.0,0.0,48.45
+Marathahalli,3080,4,3,2,Semi-Furnished,0.6,8000,271.35,1.9,5.0,268.11
+Indiranagar,1698,3,1,1,Fully Furnished,0.3,15000,273.97,1.0,10.0,287.23
+Electronic City,1628,3,10,2,Semi-Furnished,3.5,6200,116.72,1.9,5.0,120.82
+Koramangala,882,2,1,1,Semi-Furnished,1.2,14000,132.55,1.0,5.0,141.41
+Yelahanka,1035,2,0,1,Unfurnished,1.8,6000,64.44,1.0,0.0,63.39
+BTM Layout,1739,3,0,2,Semi-Furnished,1.5,9000,159.84,1.9,5.0,158.71
+BTM Layout,1763,3,3,2,Fully Furnished,1.5,9000,173.92,1.9,10.0,189.76
+Koramangala,1959,3,5,1,Semi-Furnished,1.2,14000,306.75,1.0,5.0,326.79
+Koramangala,853,2,11,1,Semi-Furnished,1.2,14000,141.13,1.0,5.0,151.27
+Whitefield,1253,3,2,1,Semi-Furnished,1.0,8500,116.56,1.0,5.0,119.3
+Electronic City,1814,3,3,2,Semi-Furnished,3.5,6200,122.29,1.9,5.0,124.2
+Whitefield,1181,2,2,1,Semi-Furnished,1.0,8500,108.55,1.0,5.0,114.61
+Jayanagar,1299,2,7,0,Unfurnished,0.8,11000,161.15,0.0,0.0,163.26
+Koramangala,1371,3,4,2,Semi-Furnished,1.2,14000,209.99,1.9,5.0,222.92
+Indiranagar,1152,2,4,1,Semi-Furnished,0.3,15000,189.54,1.0,5.0,196.25
+Marathahalli,2209,4,3,2,Semi-Furnished,0.6,8000,196.44,1.9,5.0,204.36
+HSR Layout,1693,3,9,1,Fully Furnished,2.1,10500,204.52,1.0,10.0,222.08
+Koramangala,1796,3,3,1,Unfurnished,1.2,14000,273.59,1.0,0.0,270.87
+Yelahanka,918,2,5,1,Semi-Furnished,1.8,6000,63.55,1.0,5.0,72.63
+Electronic City,1105,2,1,1,Unfurnished,3.5,6200,73.3,1.0,0.0,71.01
+Banashankari,1249,3,1,0,Semi-Furnished,0.5,8500,116.75,0.0,5.0,122.23
+Marathahalli,868,2,2,1,Unfurnished,0.6,8000,76.35,1.0,0.0,80.05
+Whitefield,1223,2,3,1,Semi-Furnished,1.0,8500,114.55,1.0,5.0,115.75
+HSR Layout,1713,3,1,0,Unfurnished,2.1,10500,191.56,0.0,0.0,199.21
+Jayanagar,1188,2,2,1,Unfurnished,0.8,11000,140.63,1.0,0.0,141.45
+HSR Layout,877,2,1,2,Fully Furnished,2.1,10500,98.79,1.9,10.0,113.17
+Whitefield,872,2,3,2,Fully Furnished,1.0,8500,82.6,1.9,10.0,98.6
+BTM Layout,1191,2,3,1,Unfurnished,1.5,9000,117.45,1.0,0.0,114.89
+Jayanagar,917,2,3,1,Fully Furnished,0.8,11000,111.46,1.0,10.0,126.46
+Jayanagar,1756,3,2,2,Fully Furnished,0.8,11000,207.94,1.9,10.0,230.41
+Marathahalli,1312,2,1,2,Semi-Furnished,0.6,8000,113.79,1.9,5.0,118.22
+Banashankari,1185,2,1,1,Unfurnished,0.5,8500,109.43,1.0,0.0,107.4
+Yelahanka,1913,3,3,1,Unfurnished,1.8,6000,126.78,1.0,0.0,131.18
+Banashankari,1138,2,5,0,Semi-Furnished,0.5,8500,110.48,0.0,5.0,109.77
+Yelahanka,578,1,2,1,Semi-Furnished,1.8,6000,37.7,1.0,5.0,43.06
+Whitefield,1272,2,0,2,Semi-Furnished,1.0,8500,110.84,1.9,5.0,120.38
+Electronic City,2097,3,3,1,Semi-Furnished,3.5,6200,140.63,1.0,5.0,150.16
+Electronic City,1835,3,0,2,Semi-Furnished,3.5,6200,115.17,1.9,5.0,126.56
+Marathahalli,947,2,5,1,Semi-Furnished,0.6,8000,87.16,1.0,5.0,89.22
+HSR Layout,716,1,2,0,Unfurnished,2.1,10500,79.67,0.0,0.0,83.64
+Whitefield,1254,2,6,0,Fully Furnished,1.0,8500,120.82,0.0,10.0,134.86
+Electronic City,631,1,1,1,Semi-Furnished,3.5,6200,41.64,1.0,5.0,49.48
+Electronic City,1502,3,1,1,Semi-Furnished,3.5,6200,100.06,1.0,5.0,101.13
+Marathahalli,2835,4,4,2,Semi-Furnished,0.6,8000,250.28,1.9,5.0,262.58
+HSR Layout,1271,2,6,2,Unfurnished,2.1,10500,148.87,1.9,0.0,155.96
+Marathahalli,1331,2,3,1,Unfurnished,0.6,8000,117.7,1.0,0.0,117.21
+BTM Layout,1758,3,2,2,Semi-Furnished,1.5,9000,170.04,1.9,5.0,182.33
+Yelahanka,1422,3,1,1,Unfurnished,1.8,6000,93.59,1.0,0.0,93.13
+Marathahalli,2078,3,4,0,Semi-Furnished,0.6,8000,183.56,0.0,5.0,186.24
+Electronic City,1948,3,2,0,Unfurnished,3.5,6200,128.41,0.0,0.0,132.69
+Marathahalli,2121,3,4,0,Fully Furnished,0.6,8000,187.26,0.0,10.0,202.9
+Electronic City,891,2,1,1,Fully Furnished,3.5,6200,59.7,1.0,10.0,72.4
+BTM Layout,2209,4,1,2,Semi-Furnished,1.5,9000,214.03,1.9,5.0,229.74
+BTM Layout,1254,2,2,0,Fully Furnished,1.5,9000,121.07,0.0,10.0,129.14
+Electronic City,1231,2,4,1,Unfurnished,3.5,6200,82.93,1.0,0.0,85.58
+Yelahanka,1113,2,4,0,Semi-Furnished,1.8,6000,74.16,0.0,5.0,81.6
+Marathahalli,1842,3,2,1,Semi-Furnished,0.6,8000,160.06,1.0,5.0,172.37
+HSR Layout,1996,3,5,0,Semi-Furnished,2.1,10500,233.55,0.0,5.0,238.47
+Jayanagar,1295,2,1,1,Semi-Furnished,0.8,11000,153.01,1.0,5.0,160.55
+Marathahalli,1481,3,3,1,Semi-Furnished,0.6,8000,132.21,1.0,5.0,140.94
+Marathahalli,2140,3,4,0,Unfurnished,0.6,8000,188.89,0.0,0.0,181.67
+Banashankari,622,1,6,0,Semi-Furnished,0.5,8500,60.23,0.0,5.0,63.11
+HSR Layout,972,2,0,1,Semi-Furnished,2.1,10500,103.7,1.0,5.0,106.34
+Yelahanka,1112,2,3,0,Semi-Furnished,1.8,6000,74.1,0.0,5.0,75.79
+Marathahalli,1033,2,2,2,Semi-Furnished,0.6,8000,90.26,1.9,5.0,98.91
+Yelahanka,1971,4,2,2,Semi-Furnished,1.8,6000,129.48,1.9,5.0,132.14
+Electronic City,1883,3,0,2,Fully Furnished,3.5,6200,118.06,1.9,10.0,128.84
+Jayanagar,2146,3,1,2,Semi-Furnished,0.8,11000,253.07,1.9,5.0,267.87
+Electronic City,835,2,3,2,Fully Furnished,3.5,6200,57.26,1.9,10.0,70.39
+Electronic City,704,1,8,1,Semi-Furnished,3.5,6200,49.98,1.0,5.0,54.49
+Indiranagar,996,2,5,0,Unfurnished,0.3,15000,169.14,0.0,0.0,165.58
